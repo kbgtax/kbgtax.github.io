@@ -1,7 +1,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | truncatewords: 50 }}{% else %}{{ site.description }}{% endif %}" />
-<meta name="author" content="{{ site.author | default: site.title }}" />
+<meta name="author" content="{{ page.author | default: site.author | default: site.title | escape }}" />
 <meta name="keywords" content="세무사, 지축세무사, 고양세무사, 삼송세무사, 상속세, 증여세, 양도소득세, 법인세, 부가세, 세무상담, 김병규세무사, 지축대표세무사" />
 <meta name="robots" content="index, follow" />
 <meta name="googlebot" content="index, follow" />
